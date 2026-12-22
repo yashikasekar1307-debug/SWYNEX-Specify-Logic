@@ -40,13 +40,13 @@ Y = NOT(reset) AND enable AND input_a AND input_b
 
 ## Additional Validation Test Cases
 
-| Test ID | Test Case | Expected | Observed | Result |
-|---|---|---|---|---|
-| T1 | Normal input | 1 | 1 | PASS |
-| T2 | Reset active | 0 | 0 | PASS |
-| T3 | Enable disabled | 0 | 0 | PASS |
-| T4 | Missing input | Missing input | Missing input | PASS |
-| T5 | Invalid input | Invalid input | Invalid input | PASS |
+| Test ID | Test Case | Inputs (Reset, Enable, A, B) | Expected | Observed | Result |
+|---|---|---|---|---|---|
+| T1 | Normal input | (0, 1, 1, 1) | 1 | 1 | PASS |
+| T2 | Reset active | (1, 1, 1, 1) | 0 | 0 | PASS |
+| T3 | Enable disabled | (0, 0, 1, 1) | 0 | 0 | PASS |
+| T4 | Missing input | (0, 1, None, 1) | Missing input | Missing input | PASS |
+| T5 | Invalid input | (0, 1, 2, 1) | Invalid input | Invalid input | PASS |
 
 ## Validation Evidence
 
@@ -66,7 +66,9 @@ Y = NOT(reset) AND enable AND input_a AND input_b
 
 Open Command Prompt in the project folder and execute:
 
-`python controller.py`
+```bash
+python controller.py
+```
 
 ## Limitations
 
