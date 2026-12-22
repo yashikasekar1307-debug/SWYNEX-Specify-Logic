@@ -42,11 +42,11 @@ Y = NOT(reset) AND enable AND input_a AND input_b
 
 | Test ID | Test Case | Expected | Observed | Result |
 |---|---|---|---|---|
-| T01 | Normal input | 1 | 1 | PASS |
-| T02 | Reset active | 0 | 0 | PASS |
-| T03 | Enable disabled | 0 | 0 | PASS |
-| T04 | Missing input | Missing input | Missing input | PASS |
-| T05 | Invalid input | Invalid input | Invalid input | PASS |
+| T1 | Normal input | 1 | 1 | PASS |
+| T2 | Reset active | 0 | 0 | PASS |
+| T3 | Enable disabled | 0 | 0 | PASS |
+| T4 | Missing input | Missing input | Missing input | PASS |
+| T5 | Invalid input | Invalid input | Invalid input | PASS |
 
 ## Validation Evidence
 
